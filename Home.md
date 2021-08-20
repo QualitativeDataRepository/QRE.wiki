@@ -22,7 +22,7 @@ In the proposal we outlined three stages of research:
 We developed a more specific [Schedule of Completion](https://docs.google.com/document/d/1sXICUI_K1IbdDjJWhReTtlku5QGM-KJ87mBpkxHeVOM/edit) ) for research activities that fall under each stage. 
 
 ## Project Meetings
-- [08.20.2021]()
+- [08.20.2021](https://docs.google.com/document/d/1_oWpRy8cueAAuRNTzBa3cQvKWLEMbW8O0vjYoHhW9Lo/edit)
 
 ## Survey Work
 - Survey is to be designed and deployed September 2021 - February 2022
